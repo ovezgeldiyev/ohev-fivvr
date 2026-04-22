@@ -1,0 +1,205 @@
+h1 {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 66px;
+  letter-spacing: 1.36985px;
+  &.big {
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 120%;
+    letter-spacing: 1.42692px;
+  }
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 55px;
+  letter-spacing: 1.14154px;
+  &.big {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 66px;
+    letter-spacing: 1.36985px;
+  }
+  &.sm {
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 1.08446px;
+  }
+}
+
+h3 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 32px;
+  letter-spacing: 0.913231px;
+  &.big {
+    font-weight: 300;
+    font-size: 44px;
+    line-height: 60px;
+    letter-spacing: 0.55px;
+  }
+}
+
+h4 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 30px;
+  letter-spacing: 0.275px;
+}
+
+h5 {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0.570769px;
+}
+
+h6 {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: 0.225px;
+  &.sup {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 33px;
+    letter-spacing: 7.5px;
+    text-transform: uppercase;
+  }
+}
+p {
+  &.sm {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0.2px;
+  }
+  &.lg {
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 38px;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 24px;
+  }
+  h1 {
+    &.big {
+      font-size: 44px;
+    }
+  }
+  body {
+    font-size: 18px;
+    line-height: 160%;
+  }
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+}
+// 930px
+@include md-lg {
+  h1 {
+    &.big {
+      font-size: 50px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 40px;
+      line-height: 55px;
+      letter-spacing: 0.5px;
+    }
+  }
+  body {
+    font-size: 20px;
+    line-height: 160%;
+  }
+  .main {
+    padding-top: 144px;
+  }
+}
+// 750px
+@include sm-md {
+  h1 {
+    font-size: 42px;
+    line-height: 137%;
+    &.big {
+      font-size: 42px;
+    }
+  }
+  h2 {
+    &.big {
+      font-size: 44px;
+      line-height: 137%;
+    }
+  }
+  p {
+    &.lg {
+      font-size: 24px;
+      line-height: 135%;
+    }
+  }
+  .main {
+    padding-top: 104px;
+  }
+}
+// 650px
+@include sm-md-extra {
+}
+// 540px
+@include xsm-sm {
+  .auto__container {
+    padding: 0 16px;
+  }
+  h1 {
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 52px;
+    letter-spacing: 1.08446px;
+    &.big {
+      font-size: 38px;
+    }
+  }
+  h2 {
+    &.sm {
+      font-size: 32px;
+      line-height: 44px;
+      letter-spacing: 0.913231px;
+    }
+    &.big {
+      font-weight: 600;
+      font-size: 38px;
+      line-height: 48px;
+      letter-spacing: 1.08446px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 44px;
+      line-height: 60px;
+      letter-spacing: 0.55px;
+    }
+  }
+  h6 {
+    &.sup {
+      font-size: 20px;
+      line-height: 30px;
+      letter-spacing: 5px;
+    }
+  }
+  p {
+    &.lg {
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 27px;
+    }
+  }
+}

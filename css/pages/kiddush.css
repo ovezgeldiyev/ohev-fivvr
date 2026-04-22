@@ -1,0 +1,234 @@
+.button {
+  font-family: "Manrope", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 27px;
+  letter-spacing: 0.570769px;
+  padding: 18px 67px;
+  border-radius: 40px;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.button.primary {
+  background-color: #0b4e96;
+  color: #fff;
+}
+.button.secondary {
+  background-color: #040608;
+  color: #fff;
+}
+.button svg {
+  width: 24px;
+  height: 24px;
+  margin-left: 10px;
+}
+
+.intro {
+  position: relative;
+}
+.intro__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  background-color: #d8d8d8;
+}
+.intro__bg::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  content: "";
+  background-color: #000;
+  opacity: 0.2;
+}
+.intro__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -o-object-fit: cover;
+}
+.intro__inner {
+  height: 288px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 30px 0;
+}
+.intro__inner-title {
+  width: 100%;
+  max-width: 680px;
+  text-align: center;
+}
+.intro__inner h1 {
+  font-weight: 600;
+  color: #fff;
+}
+
+@media (max-width: 540px) {
+  .intro__bg img.desc {
+    display: none;
+  }
+  .intro__bg img.mob {
+    display: block;
+  }
+}
+.kiddush {
+  padding: 54px 0 150px;
+}
+.kiddush .auto__container {
+  max-width: 1340px;
+}
+.kiddush__inner-row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin: 0 -20px 22px;
+}
+.kiddush__inner-foot {
+  text-align: center;
+  max-width: 853px;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.kiddush__inner-foot p {
+  width: 100%;
+  margin-bottom: 40px;
+}
+.kiddushItem {
+  width: calc(33.3% - 15px);
+  width: calc(33.3% - 40px);
+  margin: 18px 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+  padding: 54px 30px;
+  background: #cfdceb;
+  border-radius: 31px;
+  min-height: 240px;
+}
+.kiddushItem h4 {
+  color: #0b4e96;
+  margin-bottom: 22px;
+}
+.kiddushItem h3 {
+  color: #1992c0;
+}
+
+@media (max-width: 1180px) {
+  .kiddush {
+    padding: 60px 0 120px;
+  }
+  .kiddush__inner-row {
+    margin: 0 -12px 60px;
+  }
+  .kiddushItem {
+    margin: 12px;
+    width: calc(33.3% - 24px);
+    padding: 30px 20px;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  .kiddushItem h4 {
+    margin-bottom: 24px;
+  }
+}
+@media (max-width: 930px) {
+  .kiddush {
+    padding: 60px 0 90px;
+  }
+}
+@media (max-width: 750px) {
+  .kiddush {
+    padding: 44px 0 60px;
+  }
+  .kiddush__inner-row {
+    margin-bottom: 48px;
+  }
+  .kiddushItem {
+    width: calc(50% - 24px);
+    border-radius: 22px;
+  }
+  .kiddushItem:last-child {
+    width: 100%;
+  }
+}
+@media (max-width: 540px) {
+  .kiddush {
+    padding: 48px 0 60px;
+  }
+  .kiddush__inner-row {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    margin: 0 0 48px 0;
+  }
+  .kiddush__inner-foot {
+    text-align: start;
+  }
+  .kiddush__inner-foot p {
+    margin-bottom: 24px;
+  }
+  .kiddush__inner .button {
+    width: 100%;
+    max-width: unset;
+    padding: 18px 20px;
+  }
+  .kiddushItem {
+    width: 100%;
+    margin: 0 0 24px 0;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    border-radius: 14px;
+    min-height: 186px;
+  }
+  .kiddushItem:last-child {
+    margin: 0;
+  }
+  .kiddushItem h4 {
+    margin-bottom: 16px;
+  }
+}

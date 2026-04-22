@@ -1,0 +1,351 @@
+@import "../components/1-main/variables.scss";
+@import "../components/1-main/mixin.scss";
+.button {
+  font-family: $mainFont;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 27px;
+  letter-spacing: 0.570769px;
+  padding: 18px 67px;
+  border-radius: 40px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  &.primary {
+    background-color: $primary;
+    color: $white;
+  }
+  &.secondary {
+    background-color: $main;
+    color: $white;
+  }
+  svg {
+    width: 24px;
+    height: 24px;
+    margin-left: 10px;
+  }
+}
+.intro {
+  position: relative;
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: #d8d8d8;
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      content: "";
+      background: radial-gradient(
+        110.64% 50% at 50% 50%,
+        #0b4e96 0%,
+        #0c5499 0%,
+        #0c559a 50.11%,
+        #1171a8 100%
+      );
+      opacity: 0.8;
+    }
+    img {
+      @include fullImage;
+    }
+  }
+  &__inner {
+    height: 288px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0;
+    &-title {
+      width: 100%;
+      max-width: 680px;
+      text-align: center;
+    }
+    h6 {
+      color: $white;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-weight: 600;
+      color: $white;
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+    .intro {
+      &__bg {
+        img {
+          &.desc {
+            display: none;
+          }
+          &.mob {
+            display: block;
+          }
+        }
+      }
+    }
+  }
+.holidays {
+  padding: 72px 0 150px;
+  .auto__container {
+    max-width: 1340px;
+  }
+  &__inner {
+    &-title {
+      text-align: center;
+      margin-bottom: 40px;
+      h2 {
+        margin-bottom: 10px;
+        color: $primary;
+      }
+    }
+    &-content {
+      max-width: 950px;
+      margin: 0 auto 36px;
+    }
+    &-foot {
+      display: flex;
+      justify-content: center;
+    }
+  }
+  &Top {
+    display: flex;
+    margin: 0 -4px;
+    &__title {
+      width: 28%;
+      margin: 4px;
+    }
+    &__row {
+      width: 72%;
+      display: flex;
+    }
+    &__card {
+      width: calc(25% - 8px);
+      margin: 4px;
+      background: #f4f9ff;
+      border-radius: 31px;
+      min-height: 125px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      justify-content: center;
+      &:nth-child(even) {
+        background: #e7f0f9;
+      }
+      h6 {
+        font-weight: 600;
+      }
+    }
+  }
+  &Item {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 -4px;
+    &__title {
+      background: #1992c0;
+      border-radius: 31px;
+      width: 28%;
+      color: $white;
+      display: flex;
+      align-items: center;
+      padding: 30px 40px;
+      margin: 4px;
+      &.blue {
+        background: #60c5eb;
+        color: $main;
+      }
+      &.gray {
+        background: #d8e9ff;
+        color: $main;
+      }
+    }
+    &__row {
+      width: 72%;
+      display: flex;
+    }
+    &__card {
+      width: calc(25% - 8px);
+      margin: 4px;
+      border-radius: 31px;
+      min-height: 125px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      justify-content: center;
+      background: #edf5ff;
+      &:nth-child(even) {
+        background: #dbecff;
+      }
+      h5 {
+        font-weight: 600;
+        color: #1992c0;
+      }
+    }
+    &__name {
+      display: none;
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .holidays {
+    padding: 72px 0 120px;
+  }
+}
+// 930px
+@include md-lg {
+  .holidays {
+    padding: 72px 0 90px;
+    &Top {
+      margin: 0 -3px;
+      &__title {
+        margin: 4px 3px;
+      }
+      &__card {
+        margin: 4px 3px;
+        width: calc(25% - 6px);
+      }
+    }
+    &Item {
+      margin: 0 -3px;
+      &__title {
+        margin: 4px 3px;
+        padding: 18px;
+        h5 {
+          font-size: 20px;
+          line-height: 27px;
+          letter-spacing: 0.25px;
+        }
+      }
+      &__card {
+        margin: 4px 3px;
+        width: calc(25% - 6px);
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .holidays {
+    padding: 56px 0 60px;
+    &__inner {
+      &-content {
+        margin-bottom: 48px;
+      }
+    }
+    &Top {
+      display: none;
+    }
+    &Item {
+      flex-direction: column;
+      margin: 0 0 40px 0;
+      &:last-child {
+        margin: 0;
+      }
+      &__title {
+        background: unset !important;
+        padding: 0;
+        text-align: center;
+        display: block;
+        margin: 0 0 16px 0;
+        order: -1;
+        width: 100%;
+        color: $main !important;
+        h5 {
+          font-size: 20px;
+          line-height: 27px;
+          letter-spacing: 0.25px;
+        }
+      }
+      &__row {
+        width: calc(100% + 6px);
+        margin: 0 -3px;
+      }
+      &__name {
+        display: block;
+        h6 {
+          font-size: 14px;
+          line-height: 22px;
+        }
+        p {
+          &.sm {
+            font-size: 14px;
+            line-height: 22px;
+          }
+        }
+      }
+      &__card {
+        border-radius: 22px;
+        padding: 10px;
+        h5 {
+          margin-bottom: 16px;
+          font-size: 16px;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .holidays {
+    padding: 48px 0 60px;
+    &__inner {
+      &-title {
+        margin-bottom: 32px;
+      }
+      h2 {
+        font-weight: 600;
+        font-size: 38px;
+        line-height: 52px;
+        letter-spacing: 1.08446px;
+      }
+      .button {
+        padding: 18px 20px;
+        width: 100%;
+        max-width: unset;
+      }
+    }
+    &Item {
+      &__row {
+        margin: 0 -2px;
+        width: calc(100% + 4px);
+      }
+      &__name {
+        display: block;
+        h6 {
+          font-size: 12px;
+          line-height: 16px;
+          letter-spacing: 0.15px;
+        }
+        p {
+          &.sm {
+            font-size: 12px;
+            line-height: 16px;
+            letter-spacing: 0.15px;
+          }
+        }
+      }
+      &__card {
+        border-radius: 14px;
+        padding: 6px;
+        margin: 2px;
+        width: calc(25% - 4px);
+        min-height: 105px;
+        h5 {
+          font-size: 13px;
+          line-height: 18px;
+          letter-spacing: 0.1625px;
+        }
+      }
+    }
+  }
+}
